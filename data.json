@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29 12:21",
- "today": "2026-12-29",
+ "generated": "2026-12-30 10:44",
+ "today": "2026-12-30",
  "stores": [
   {
    "id": "matsudo",
@@ -33,10 +33,10 @@
    ],
    "upcoming": [
     {
-     "start": "2026-12-30",
-     "end": "2026-12-30",
-     "title": "12/30（水）アトレ松戸にて「年末大抽選会」が開催！当たりは2,027本、お肉や海鮮、フルーツの詰め合わせも当たる",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xZzlKYWRyV1lFWDhtalNIV2pFclBhcmR5em1LZlVwU3F3QTNQeHRfcXN2NE9BcGJGdVNjdzlpZnp4OHZBOVppWnRwRGIyZlk?oc=5",
+     "start": "2026-12-26",
+     "end": "2027-01-31",
+     "title": "12/26（土）〜1/31（日）プラーレ松戸にて「PLARE BARGAIN！」が開催！洋服や靴、アクセサリーなどが最大70%OFF、1/2（土）3（日）はポイント3倍も",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44Y3M2Q056Z2ExUHFnQUltRVFEZ2hWaHdNWFVzdnJrV1EzdXRiZl8xOElGS0RQRWJZYUw0Vl9XZWVIQnEyYlh6TXdoSXQ0U3M?oc=5",
      "desc": "",
      "source": "松戸つうしん",
      "img": "",
@@ -90,20 +90,55 @@
       "フェス",
       "開催"
      ]
+    },
+    {
+     "start": "2027-02-27",
+     "end": "2027-02-27",
+     "title": "新シリーズ「ウルトラヒーローズ THE LIVE ～守るべき者の覚悟～」千葉県松戸市・森のホール21 大ホールで2027年2月27日(土)に開催 – ウルトラマン・円谷プロ公式",
+     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1ILUkyQVlFNmtxamNXV2l1d0wzMFhDNDMzVHhyZjllVEdlSmI3ZHRicksxdGlyTXNoQXhMUWZUbF9YQmN6?oc=5",
+     "desc": "",
+     "source": "円谷プロ公式サイト",
+     "img": "",
+     "keywords": [
+      "開催"
+     ]
     }
    ],
    "recent": [
     {
-     "title": "12/30（水）アトレ松戸にて「年末大抽選会」が開催！当たりは2,027本、お肉や海鮮、フルーツの詰め合わせも当たる",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xZzlKYWRyV1lFWDhtalNIV2pFclBhcmR5em1LZlVwU3F3QTNQeHRfcXN2NE9BcGJGdVNjdzlpZnp4OHZBOVppWnRwRGIyZlk?oc=5",
+     "title": "【千葉のイベント】今週末(10月17日・18日)に行きたい！「松戸神社神幸祭」「2026八千代どーんと祭」など千葉県のお祭り＆フェス",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03ZzlHRi1vaXBVeDhFNW9wWjFJMWRoWkxpX1dNWXBweVVXaUMtTnZtYVJ2TzdXWXF0Wjh1dnFHaEpCMW9QWlJPb3B3WVhPd1VqSFRPSkRn0gFbQVVfeXFMTWtOb1NtQXpZR1E1dmJvUUpvblE1XzhoMkZEMW5rT1FFajI0cV9nRWtSU2dOSXlhZmVTSi04VGc3QjN2Z3lZUkpjbWpPWGdSaDRJcmlDb0UwQkF5bw?oc=5",
      "desc": "",
-     "pub": "2026-12-28",
+     "pub": "2026-12-29",
+     "img": "",
+     "source": "ウォーカープラス",
+     "dates": [
+      [
+       "2027-10-17",
+       "2027-10-18"
+      ]
+     ],
+     "keywords": [
+      "イベント",
+      "フェス",
+      "祭"
+     ]
+    },
+    {
+     "title": "12/26（土）〜1/31（日）プラーレ松戸にて「PLARE BARGAIN！」が開催！洋服や靴、アクセサリーなどが最大70%OFF、1/2（土）3（日）はポイント3倍も",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44Y3M2Q056Z2ExUHFnQUltRVFEZ2hWaHdNWFVzdnJrV1EzdXRiZl8xOElGS0RQRWJZYUw0Vl9XZWVIQnEyYlh6TXdoSXQ0U3M?oc=5",
+     "desc": "",
+     "pub": "2026-12-29",
      "img": "",
      "source": "松戸つうしん",
      "dates": [
       [
-       "2026-12-30",
-       "2026-12-30"
+       "2026-12-26",
+       "2027-01-31"
+      ],
+      [
+       "2027-01-02",
+       "2027-01-02"
       ]
      ],
      "keywords": [
@@ -271,6 +306,23 @@
      ]
     },
     {
+     "title": "11/7（土）市立松戸高校にて「令和8年度 松戸市防災フェア」が開催！降雨体験車やVR・AR体験、ちびっこレスキューにキャンピングカーの展示も",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iMEZtRXJITjc0RmktS3lidzYyU2ZPZEN6Mkw0bHBXa2g4NHJQWGtxdXA2c2VLa1YxSWFscWI1d21wQmVnMWdRQnl0QnotTHc?oc=5",
+     "desc": "",
+     "pub": "2026-12-16",
+     "img": "",
+     "source": "松戸つうしん",
+     "dates": [
+      [
+       "2026-11-07",
+       "2026-11-07"
+      ]
+     ],
+     "keywords": [
+      "開催"
+     ]
+    },
+    {
      "title": "常磐線に「グリウォリ電車」　車内広告で新生ラグビーチームの全選手紹介",
      "link": "https://matsudo.keizai.biz/headline/1267/",
      "desc": "ラグビーチーム「JR東日本グリーンウォリアーズ東葛」のラッピング電車「グリウォリ電車」が12月7日、JR常磐線で運行を始めた。",
@@ -284,40 +336,10 @@
       ]
      ],
      "keywords": []
-    },
-    {
-     "title": "松戸経経済新聞、年間PVランキング1位は「柏まつり」　柏おどりで3000人参加に挑戦",
-     "link": "https://matsudo.keizai.biz/headline/1266/",
-     "desc": "松戸経済新聞の2026年年間PV（ページビュー）ランキング1位は、「柏まつり」で柏おどりで参加者3000人の日本記録挑戦を伝えた記事だった。",
-     "pub": "2026-12-11",
-     "img": "https://images.keizai.biz/matsudo_keizai/headline/1796954818.jpg",
-     "source": "松戸経済新聞",
-     "dates": [],
-     "keywords": [
-      "まつり"
-     ]
-    },
-    {
-     "title": "12/12（土）松戸運動公園野球場にて「第3回松戸ベースボールフェスティバル」が開催！元プロ野球選手の野球教室や「偽ジャパン」も登場",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91UFAzOFJrNDM0TkNRYmlya1B5Y0xQUExHWVUwOU9WOTZ0VHJ1VzhIalZoSFFKdWdzSnNVTW11Sl9vNUZUM2h0d1JaYnBwMmc?oc=5",
-     "desc": "",
-     "pub": "2026-12-11",
-     "img": "",
-     "source": "松戸つうしん",
-     "dates": [
-      [
-       "2026-12-12",
-       "2026-12-12"
-      ]
-     ],
-     "keywords": [
-      "フェス",
-      "開催"
-     ]
     }
    ],
-   "latest_pub": "2026-12-28",
-   "fetched": 43
+   "latest_pub": "2026-12-29",
+   "fetched": 47
   },
   {
    "id": "mukogaoka",
@@ -347,16 +369,6 @@
    "upcoming": [],
    "recent": [
     {
-     "title": "川崎でデートするならココ！おすすめスポット13選｜レッツエンジョイ東京",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aUWFyYnEwakZ3QlpBVUpCT182Q0dwRnEyZV85aG45UU1TU0NiSUNiVzRLQkhTb0hBZnhSTUdtREdXM1FvMThCWlVYeUVHMDRxckhJ?oc=5",
-     "desc": "",
-     "pub": "2026-12-24",
-     "img": "",
-     "source": "レッツエンジョイ東京",
-     "dates": [],
-     "keywords": []
-    },
-    {
      "title": "麻生区 楽しく備えを学ぶ イベントで防災・防犯訓練",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Lc18zWW5ubG5NU0RSN2Q0RnBTaXFucmlrb1djN1Q5M1NrZjhXeWpNYUp6dDV0XzNWb1NBLWJDR0VzeEVxdWxnYS1HdW1MelYzLURNZmREcEJjMVlTY1N5SkdBYWU?oc=5",
      "desc": "",
@@ -453,6 +465,23 @@
      "dates": [],
      "keywords": [
       "イベント"
+     ]
+    },
+    {
+     "title": "【川崎市多摩区】青い客車近くの森が会場！生田緑地で「絵よ、うごきだせ!!みんなの青空絵画展vol.5」が12/5・6に開催されます！",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80Nm1saFRZSE5xTF9VRFdLSG40anJfZmdXTFo0X2JIOWg3VXh3ZS1mLU5QU3g4cGJ1cHVRRTJGUjZobVhsd0tTdjMwUVNzQkJOTTNxUkZrd3VTXzFjdEZna2taWG4xTlFmYnRKa0NB?oc=5",
+     "desc": "",
+     "pub": "2026-12-05",
+     "img": "",
+     "source": "号外NET 川崎市多摩区",
+     "dates": [
+      [
+       "2026-12-05",
+       "2026-12-05"
+      ]
+     ],
+     "keywords": [
+      "開催"
      ]
     },
     {
@@ -560,8 +589,8 @@
      ]
     }
    ],
-   "latest_pub": "2026-12-24",
-   "fetched": 34
+   "latest_pub": "2026-12-18",
+   "fetched": 35
   },
   {
    "id": "noborito",
@@ -591,16 +620,6 @@
    "upcoming": [],
    "recent": [
     {
-     "title": "川崎でデートするならココ！おすすめスポット13選｜レッツエンジョイ東京",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aUWFyYnEwakZ3QlpBVUpCT182Q0dwRnEyZV85aG45UU1TU0NiSUNiVzRLQkhTb0hBZnhSTUdtREdXM1FvMThCWlVYeUVHMDRxckhJ?oc=5",
-     "desc": "",
-     "pub": "2026-12-24",
-     "img": "",
-     "source": "レッツエンジョイ東京",
-     "dates": [],
-     "keywords": []
-    },
-    {
      "title": "麻生区 楽しく備えを学ぶ イベントで防災・防犯訓練",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Lc18zWW5ubG5NU0RSN2Q0RnBTaXFucmlrb1djN1Q5M1NrZjhXeWpNYUp6dDV0XzNWb1NBLWJDR0VzeEVxdWxnYS1HdW1MelYzLURNZmREcEJjMVlTY1N5SkdBYWU?oc=5",
      "desc": "",
@@ -697,6 +716,23 @@
      "dates": [],
      "keywords": [
       "イベント"
+     ]
+    },
+    {
+     "title": "【川崎市多摩区】青い客車近くの森が会場！生田緑地で「絵よ、うごきだせ!!みんなの青空絵画展vol.5」が12/5・6に開催されます！",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80Nm1saFRZSE5xTF9VRFdLSG40anJfZmdXTFo0X2JIOWg3VXh3ZS1mLU5QU3g4cGJ1cHVRRTJGUjZobVhsd0tTdjMwUVNzQkJOTTNxUkZrd3VTXzFjdEZna2taWG4xTlFmYnRKa0NB?oc=5",
+     "desc": "",
+     "pub": "2026-12-05",
+     "img": "",
+     "source": "号外NET 川崎市多摩区",
+     "dates": [
+      [
+       "2026-12-05",
+       "2026-12-05"
+      ]
+     ],
+     "keywords": [
+      "開催"
      ]
     },
     {
@@ -804,8 +840,8 @@
      ]
     }
    ],
-   "latest_pub": "2026-12-24",
-   "fetched": 34
+   "latest_pub": "2026-12-18",
+   "fetched": 35
   },
   {
    "id": "namba",
@@ -846,19 +882,6 @@
     {
      "start": "2027-01-09",
      "end": "2027-01-09",
-     "title": "ホロライブ ポップアップ in なんばマルイ 1月9日より開催!",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSWlWa1F4YWNiUHdIeVlqOUJhTVRlUi1IRWtrSG1CZVJxcUhvWXF1dHJwUlFmRWRPU2tGY292QVNISGRBVXZpc3h3RllWQjliSXdockRCbExjVDdObjVnM2QydUlGaFpXRnJuei1JbHd3bnJJSUhEdk13eUFwZm5ScnhGU1hyQjRCY1Zj?oc=5",
-     "desc": "",
-     "source": "コラボカフェ",
-     "img": "",
-     "keywords": [
-      "開催",
-      "ライブ"
-     ]
-    },
-    {
-     "start": "2027-01-09",
-     "end": "2027-01-09",
      "title": "ミナミで新春行事「宝恵かご」　朝ドラ「ブラッサム」出演者参加も",
      "link": "https://namba.keizai.biz/headline/6003/",
      "desc": "今宮戎（えびす）神社（大阪市浪速区恵美須西1）の「十日戎」の開催に合わせ、タレントや福娘らを乗せた「宝恵（ほえ）かご行列」が2027年1月9日、ミナミの繁華街を練り歩く。",
@@ -879,6 +902,18 @@
      "keywords": []
     },
     {
+     "start": "2027-02-14",
+     "end": "2027-02-14",
+     "title": "約100万球のLEDで彩る「なんば光旅」を開催！（2026年11月13日(金)～2027年2月14日(日)）＜観覧無料！なんばエリアの冬の風物詩＞15回目を迎え、通天閣が初参加！ | 株式会社NANKAIのプレスリリース",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCdFpsX1hZQ0hVMzJFeERNR1BvRXFoRDhGQk84QzhGM09IR3FYZE5fU0Nkd1RvU3pwQWg2dUZVMi1rRENhZlRzd250Ulp4WVIyaDE5UXZpM2IxdTAzV2N5a1hvVEhDZjF3Y2RZ?oc=5",
+     "desc": "",
+     "source": "PR TIMES",
+     "img": "",
+     "keywords": [
+      "開催"
+     ]
+    },
+    {
      "start": "2027-03-20",
      "end": "2027-03-20",
      "title": "[なんばパークスリニューアル記念イベント]みんなで作る！ STALOGY®丸シールで作る！満開の桜を咲かせて春を呼ぼう！参加型巨大アート制作イベント開催‐3月20日（金）～3月23日（月）実施",
@@ -893,6 +928,18 @@
     }
    ],
    "recent": [
+    {
+     "title": "セレブロファーマ株式会社、みずほ銀行主催「みずほ関西・共創フェス2026」創薬・先端医療分野のピッチに登壇",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kUEhvcWJLZ0wwQVBJMkRjNTJNaTNqS2NJS0k2WWdocU5HdzVvSkRVaFFvNWlyNjJhLWFnQ002TnhCV3FiX1kxUFRnSUFPTnB1SFloc2N0UnpTSHp6TlJCcndQd2VHZ1lnQnJjRnF5ZFRkbFl3LXJmLV9nSQ?oc=5",
+     "desc": "",
+     "pub": "2026-12-29",
+     "img": "",
+     "source": "ニコニコニュース",
+     "dates": [],
+     "keywords": [
+      "フェス"
+     ]
+    },
     {
      "title": "大阪高島屋で「名探偵プリキュア！展」　世界観再現した展示ヒントに謎解き",
      "link": "https://namba.keizai.biz/headline/6004/",
@@ -910,11 +957,11 @@
     },
     {
      "title": "【2026−2027年カウントダウン】無料で楽しめる！ 大阪・京都・和歌山のカウントダウンイベント",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMTJTLU04d09pdDFaZ3UtSTk3aml2bjNVRUR3aGhVNUpaVzJLcjVDWXpzaDRtYVpyeEVXSElJTkdLNTRxNFlpTUxDTS1EckdKenBBOXdPRm9FLThTMHdpWHdaMTZqbXFOMlN2Rlo2N25wd2tEY2ItZHZPc0ZHQ1hBX1FyeEFiN0c3ZUlxUTF5dENBeFQ2R1p0NURkQ0V2UGxpM1VPcVZKU0NuaTNhTzRsazI5bTJfakEwZDQ1bDdKRFp6N1ViZExB0gF3QVVfeXFMUEVQMmRnRFU5VkhnTHZ6VXJBbE5lbHFEUkdYdVNWX19tQXROYWNpdFRnMk1TZGpzM1dsWVJFZ1RldTJVMzFfZ0hWMGdrejczcnJWcTZuTXJFejlCZHZKU01aWEpBaTc5TTN4LUdLM2djeXhGU3hqczg?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9XeVcwNXFCOWkxeVpwOTFfNWcyLUVobUFZdDF5N2RFOWhPUWE1V01lOE80VUN5TE5yTWJkby1B?oc=5",
      "desc": "",
      "pub": "2026-12-28",
      "img": "",
-     "source": "ｄメニューニュース",
+     "source": "https://miyoca.jp/",
      "dates": [],
      "keywords": [
       "イベント"
@@ -922,11 +969,11 @@
     },
     {
      "title": "子どもたちが歯医者さんに！なんばエッセ歯科・小児歯科クリニックが「歯医者さん体験」を中心としたクリスマスイベントを開催",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kZVcxTzc5QVhqNEhDMjUzZTIxQUI0cWpnZEFQcDdaZEFLZENEVTRObGgzMlp0Tk9mS1dGRlhxSVhPb2U2QUdRQVhubmI1amNNYTA1dkhZdnpMMmhUbUdESkFrMlI4bTdwRTBsbTF6bFBYczZIcDUtb0lxYw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52eERoWXJXazZYemxnV3hDUjhXSHYwOENNMi1ZQVU0RktVbERpSHFDSTJTd0pDdGlKMEZ4MGg2MkNHMzZsNk94R05xeURwTi1kOUpWcWllZV96X3lzOWVQZ0pJTWVwTjdoTlNR?oc=5",
      "desc": "",
      "pub": "2026-12-28",
      "img": "",
-     "source": "ニコニコニュース",
+     "source": "PR TIMES",
      "dates": [],
      "keywords": [
       "イベント",
@@ -935,16 +982,16 @@
      ]
     },
     {
-     "title": "なんばエッセ歯科で子ども向けクリスマスイベント",
-     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE55OGZJaUtrWkNLU3A0ZFM1Z1Y4a1phcHRvLTFUajc1dmNRaGZPTWU4SHJVMUpjZmdMdjBiM1ZmRm9BeFZWN25Z?oc=5",
+     "title": "【大阪】キングコング西野亮廣による“新ハロウィンイベント” 南海なんば駅前、約5000個の提灯や目玉オブジェ",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLMGd2TjlKRmNnTmJJVk5BTG5rbjdBMjgxZ1U2MWlkWWFIamx3VHdyeE9zNFNhckZOWjd4OW1wb1RaN1RueHJPbVh2MlNZVnJDbDFHa2h0R1IweWJ1eTFJZzlIZw?oc=5",
      "desc": "",
      "pub": "2026-12-28",
      "img": "",
-     "source": "Dellows News",
+     "source": "山陽新聞",
      "dates": [],
      "keywords": [
       "イベント",
-      "クリスマス"
+      "ハロウィン"
      ]
     },
     {
@@ -958,28 +1005,6 @@
      "keywords": [
       "イベント",
       "開催"
-     ]
-    },
-    {
-     "title": "ホロライブ ポップアップ in なんばマルイ 1月9日より開催!",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSWlWa1F4YWNiUHdIeVlqOUJhTVRlUi1IRWtrSG1CZVJxcUhvWXF1dHJwUlFmRWRPU2tGY292QVNISGRBVXZpc3h3RllWQjliSXdockRCbExjVDdObjVnM2QydUlGaFpXRnJuei1JbHd3bnJJSUhEdk13eUFwZm5ScnhGU1hyQjRCY1Zj?oc=5",
-     "desc": "",
-     "pub": "2026-12-26",
-     "img": "",
-     "source": "コラボカフェ",
-     "dates": [
-      [
-       "2027-01-09",
-       "2027-01-09"
-      ],
-      [
-       "2027-01-09",
-       "2027-01-09"
-      ]
-     ],
-     "keywords": [
-      "開催",
-      "ライブ"
      ]
     },
     {
@@ -1010,28 +1035,6 @@
       [
        "2027-05-09",
        "2027-05-09"
-      ]
-     ],
-     "keywords": [
-      "イベント",
-      "開催"
-     ]
-    },
-    {
-     "title": "大阪・大丸心斎橋店開業３００年 １１月１日で、イベント開催",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xYTZ1eWVDbzlkRzhkb0pOMnNaYkxsNXdobEdKR0JrRzdYSGpuc083NmhXMEhUVnFVUzR2c1FEMmdRZ1MwSVJscENyWURjZEd4a2c?oc=5",
-     "desc": "",
-     "pub": "2026-12-25",
-     "img": "",
-     "source": "山陽新聞",
-     "dates": [
-      [
-       "2026-11-01",
-       "2026-11-01"
-      ],
-      [
-       "2026-11-01",
-       "2026-11-01"
       ]
      ],
      "keywords": [
@@ -1110,20 +1113,33 @@
      "keywords": []
     },
     {
-     "title": "【情報解禁第2弾】『おはよう朝日です』×「なんば光旅」初のコラボイベント「おはよう朝日ですPresentsおでかけ！おきたないと in なんば光旅」の詳細を公開！",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqVnlSMHZJNTNRd3JIdS1DemNpNnU1R2dzbUFkbmFtZlFJb0tuNmtKZ003d3k5OGplQnFrUjlsVml6VmNSTGVnSmFYcnd2d0pQWk91c3VvMGFPZXRM?oc=5",
+     "title": "大丸心斎橋店×心斎橋PARCOが共同開催！アニメ・ゲーム・キャラクターが集結する夏休みイベント「SHINSAIBASHI PARCO×DAIMARU POP CULTURE FESTA」開催！",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LRkNiclpVbTU4Mk5WNlo0anpmMl9ha2dmSWZvckgtWHljM2tvR251OW1CSzFib3J3RXo2RWVGSmxEWVhyUDdjMGFrU01SLTVMeGpjZlpvVG9qTFZNZFUtLVdWckdiR3dqUGI0?oc=5",
      "desc": "",
      "pub": "2026-12-22",
      "img": "",
-     "source": "愛媛新聞",
+     "source": "PR TIMES",
+     "dates": [],
+     "keywords": [
+      "イベント",
+      "開催"
+     ]
+    },
+    {
+     "title": "【情報解禁第2弾】『おはよう朝日です』×「なんば光旅」初のコラボイベント「おはよう朝日ですPresentsおでかけ！おきたないと in なんば光旅」の詳細を公開！",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qeEVrM0oxcF9MN3pFYkZQdzVLOFVnSFgzVnVxU21FTEhLNmozOFUwUm12dkxsZjhsb0FZTVJFWHA5Ql9zck9RclRIWVdJWms?oc=5",
+     "desc": "",
+     "pub": "2026-12-22",
+     "img": "",
+     "source": "AGARA 紀伊民報",
      "dates": [],
      "keywords": [
       "イベント"
      ]
     }
    ],
-   "latest_pub": "2026-12-28",
-   "fetched": 80
+   "latest_pub": "2026-12-29",
+   "fetched": 78
   },
   {
    "id": "maebashi",
@@ -1197,32 +1213,19 @@
      "keywords": [
       "イベント"
      ]
-    },
-    {
-     "start": "2027-01-09",
-     "end": "2027-01-09",
-     "title": "【前橋市】新春恒例「前橋初市まつり2027」が1/9に開催！前橋ウィッチーズのグッズ販売や猿まわし、露店などが登場します！",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCODR5cWZieV9xVm1LX1Nrc3dVTmNvN0dMbTkzWGxYdTFodTFtODFIeTQweEl5SFl4UlduMlZSMDRPNTZRWEZsNURuRmlBcjJOTU5zTUhjekdiZmpWMy1ON185TktrcFlYdmpJ?oc=5",
-     "desc": "",
-     "source": "地域ニュースサイト号外NET",
-     "img": "",
-     "keywords": [
-      "まつり",
-      "開催"
-     ]
-    },
-    {
-     "start": "2027-02-03",
-     "end": "2027-02-03",
-     "title": "災害復興支援 陸上自衛隊 第12音楽隊チャリティ演奏会｜2027年2月3日(水)",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSWo2eWotUzM3NDd3WkRtLVhwd1g3RzlIWUNMUXVadnY1a0hyUklqUFBOZEljN0RydWdyRzl1Q0JMY3ZxWTJqaUNWbXFTb2EzTV85MG1UQWU3cGFyY2FsTjYzb0pOMEtVYWVJWEdEeWY3cVl2ZFVQVlU3VXEtVGp4VFBlWW9sM1ljRXZNTHptcm9jRFk?oc=5",
-     "desc": "",
-     "source": "陸自調査団",
-     "img": "",
-     "keywords": []
     }
    ],
    "recent": [
+    {
+     "title": "高崎前橋「2027福袋」ほぼ例年並みながら「前橋スズラン分」まるっと減",
+     "link": "https://takasaki.keizai.biz/headline/5385/",
+     "desc": "高崎前橋の百貨店・大型ショッピングセンターが2027年初売りに用意した「福袋」の数は各店ほぼ例年並みで、「前橋スズラン」分が0、「けやきウォーク前橋」が数量非公開のため前橋は数が出せなかった。",
+     "pub": "2026-12-30",
+     "img": "https://images.keizai.biz/takasaki_keizai/headline/1798583700795761.jpg",
+     "source": "高崎前橋経済新聞",
+     "dates": [],
+     "keywords": []
+    },
     {
      "title": "高崎前橋「初日の出」おすすめスポット　「ほぼの駅」駐車場無料開放",
      "link": "https://takasaki.keizai.biz/headline/5384/",
@@ -1249,6 +1252,19 @@
      "keywords": []
     },
     {
+     "title": "ビーチコートのオープニングイベントを開催します",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OS2tkSk1GMnZ4RE9OZnY3Vm9MTG1ObVh5VEZrYnBZUzdUX2l4dlpCRjZPbkZrRFZESFdZWlF0d01OVHdQQ3Q0UWFCSjRIX0JwNkhFbEZTbjRaS0U?oc=5",
+     "desc": "",
+     "pub": "2026-12-28",
+     "img": "",
+     "source": "前橋市",
+     "dates": [],
+     "keywords": [
+      "イベント",
+      "開催"
+     ]
+    },
+    {
      "title": "【特集】群馬の年越しイベント2026ー2027 鐘つきや花火大会で良い新年を迎えよう",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ISF9OUVhINWtINXpOd0ZsZjJvU1F3YkRzeTRuUDdEcnByYVdoUUZmZ1l2SlJraEZheEVxMW9PZHhaRkU2UTVHVDFLc1IyaHVVdlpLclNMSGRUQQ?oc=5",
      "desc": "",
@@ -1260,19 +1276,6 @@
       "イベント",
       "花火",
       "大会"
-     ]
-    },
-    {
-     "title": "ビーチコートのオープニングイベントを開催します",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HX0lPVk9UWFVZczgwR19Yb0FaZldsZ3plNHYtV0lSQTFXMHhSNW1NMnJLZ180QWM5OU43OGZva1dFREhGMk5keUdzR2xGOGRhMktZOW0zb2c0VFNLRk9kNmNVc1NVUUJpcVV3RXhHdXBsLTZJQXhz?oc=5",
-     "desc": "",
-     "pub": "2026-12-28",
-     "img": "",
-     "source": "前橋市",
-     "dates": [],
-     "keywords": [
-      "イベント",
-      "開催"
      ]
     },
     {
@@ -1288,8 +1291,8 @@
      ]
     },
     {
-     "title": "《群馬のイベント情報》自然観察と歴史学習（前橋市）",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NYk1GZkJndXVIZVlYbEFKbW9VbFc3bUZIeDc0Ym1jV3EwbVRRNmM0VmVEbnh3U1dyTnA2Y21rVnVqZzlFbVJ3c3IyZHhyNkpHZHBtWXhJZ0o5UQ?oc=5",
+     "title": "《群馬のイベント情報》箏の体験教室（前橋市）",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YWXdKY1Zvd1pzRnNLdUtuNm10Zk1pbndMdExFTExNbjB3akQzcWg0RDhpTmVBM3pDT00zcDRYRmVXSmQ1aXV1S2tlY3V4aERqQ0dlZ0JhenZaQQ?oc=5",
      "desc": "",
      "pub": "2026-12-27",
      "img": "",
@@ -1310,8 +1313,8 @@
      "keywords": []
     },
     {
-     "title": "《群馬のイベント情報》箏の体験教室（前橋市）",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YWXdKY1Zvd1pzRnNLdUtuNm10Zk1pbndMdExFTExNbjB3akQzcWg0RDhpTmVBM3pDT00zcDRYRmVXSmQ1aXV1S2tlY3V4aERqQ0dlZ0JhenZaQQ?oc=5",
+     "title": "《群馬のイベント情報》自然観察と歴史学習（前橋市）",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NYk1GZkJndXVIZVlYbEFKbW9VbFc3bUZIeDc0Ym1jV3EwbVRRNmM0VmVEbnh3U1dyTnA2Y21rVnVqZzlFbVJ3c3IyZHhyNkpHZHBtWXhJZ0o5UQ?oc=5",
      "desc": "",
      "pub": "2026-12-27",
      "img": "",
@@ -1343,25 +1346,6 @@
      ]
     },
     {
-     "title": "災害復興支援 陸上自衛隊 第12音楽隊チャリティ演奏会｜2027年2月3日(水)",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSWo2eWotUzM3NDd3WkRtLVhwd1g3RzlIWUNMUXVadnY1a0hyUklqUFBOZEljN0RydWdyRzl1Q0JMY3ZxWTJqaUNWbXFTb2EzTV85MG1UQWU3cGFyY2FsTjYzb0pOMEtVYWVJWEdEeWY3cVl2ZFVQVlU3VXEtVGp4VFBlWW9sM1ljRXZNTHptcm9jRFk?oc=5",
-     "desc": "",
-     "pub": "2026-12-26",
-     "img": "",
-     "source": "陸自調査団",
-     "dates": [
-      [
-       "2027-02-03",
-       "2027-02-03"
-      ],
-      [
-       "2027-02-03",
-       "2027-02-03"
-      ]
-     ],
-     "keywords": []
-    },
-    {
      "title": "障害者が関わったコーヒーの販売や自閉症の人のアート作品 JOMOスクエア（群馬・前橋市）で社会参加促すインクルーシブマルシェ",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCcXhwSS1ud09hRnVTb1hhbDhpcHB6YTdETUdDMjVESzNFS2xfbHplZ1EydGc0Y3pnQy1BWllrcjRlVjZBWjdWdkpkYkdDdXBUOVN2bUpJcHNQQQ?oc=5",
      "desc": "",
@@ -1387,24 +1371,6 @@
       ]
      ],
      "keywords": [
-      "開催"
-     ]
-    },
-    {
-     "title": "【前橋市】新春恒例「前橋初市まつり2027」が1/9に開催！前橋ウィッチーズのグッズ販売や猿まわし、露店などが登場します！",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCODR5cWZieV9xVm1LX1Nrc3dVTmNvN0dMbTkzWGxYdTFodTFtODFIeTQweEl5SFl4UlduMlZSMDRPNTZRWEZsNURuRmlBcjJOTU5zTUhjekdiZmpWMy1ON185TktrcFlYdmpJ?oc=5",
-     "desc": "",
-     "pub": "2026-12-25",
-     "img": "",
-     "source": "地域ニュースサイト号外NET",
-     "dates": [
-      [
-       "2027-01-09",
-       "2027-01-09"
-      ]
-     ],
-     "keywords": [
-      "まつり",
       "開催"
      ]
     },
@@ -1440,10 +1406,27 @@
       "イベント",
       "開催"
      ]
+    },
+    {
+     "title": "ピクトレ「電柱」撮影で報酬　高崎1043本・前橋676本、1本100円",
+     "link": "https://takasaki.keizai.biz/headline/5380/",
+     "desc": "電柱撮影チームバトルゲーム「NTT ME 報酬アゲアゲイベント冬の陣26/27」が12月19日、始まった。",
+     "pub": "2026-12-23",
+     "img": "https://images.keizai.biz/takasaki_keizai/headline/1797977420116843.jpg",
+     "source": "高崎前橋経済新聞",
+     "dates": [
+      [
+       "2026-12-19",
+       "2026-12-19"
+      ]
+     ],
+     "keywords": [
+      "イベント"
+     ]
     }
    ],
-   "latest_pub": "2026-12-29",
-   "fetched": 80
+   "latest_pub": "2026-12-30",
+   "fetched": 79
   },
   {
    "id": "ishiyama",
@@ -1522,6 +1505,19 @@
      ]
     },
     {
+     "title": "画像5 / 13＞びわ湖大花火大会のおすすめの行き方は？約1万発の花火が湖面と夜空をアートに彩る！",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56MzM3WUlMZk02S29VNmtxYm81bnhudlItYVRPaTJ1Wkh2ZXF4a2RqY3FOY0diZnRBS2xkM3NwaUJ1UThsQjZ4aVRxOU1mV0E1MVZZUUE3aTVlYnpOZE5XV2FteGJWeW1RclJKeUtB?oc=5",
+     "desc": "",
+     "pub": "2026-12-28",
+     "img": "",
+     "source": "ウォーカープラス",
+     "dates": [],
+     "keywords": [
+      "花火",
+      "大会"
+     ]
+    },
+    {
      "title": "＜画像20 / 24＞有料席で花火大会を鑑賞しよう！ホテル宿泊がセットになった便利でお得な花火大会鑑賞ツアーがウォーカープラスから発売｜ウォーカープラス",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83TGpMNzFwejRBTlc2OWp4TVZtWDNtZWxhUjFpY1R6Q0llTTFlQ0RCcXFVWTVOZmdJbWJwY2laUXlZTDFnR1NDalFlUVlLN05jdkJyNE9nRWo2eDE2aWZkMkliZTVuWWl0WTFmekpB?oc=5",
      "desc": "",
@@ -1570,19 +1566,6 @@
      "keywords": []
     },
     {
-     "title": "画像5 / 13＞びわ湖大花火大会のおすすめの行き方は？約1万発の花火が湖面と夜空をアートに彩る！",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56MzM3WUlMZk02S29VNmtxYm81bnhudlItYVRPaTJ1Wkh2ZXF4a2RqY3FOY0diZnRBS2xkM3NwaUJ1UThsQjZ4aVRxOU1mV0E1MVZZUUE3aTVlYnpOZE5XV2FteGJWeW1RclJKeUtB?oc=5",
-     "desc": "",
-     "pub": "2026-12-23",
-     "img": "",
-     "source": "ウォーカープラス",
-     "dates": [],
-     "keywords": [
-      "花火",
-      "大会"
-     ]
-    },
-    {
      "title": "大津市郊外の「マルシェ」1万人来場する一大イベントに 飲食ブースやハンドメイド品販売など",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5abV9rV01lRG8tbDIyT3E3VWJSeklTTGhaQS1HcF9mZWNUdVU4WjdLelVvc1pzcHBPVkM3dnhnTkxrNVpUUXRSRVBHN0o5cWxsNVBzY2hFc3Q?oc=5",
      "desc": "",
@@ -1609,15 +1592,15 @@
      ]
     },
     {
-     "title": "大津市科学館ホームページ「イベントカレンダー」および「お問い合わせフォーム」の一時停止について",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YSVFacWtSanJvRzcxejQ3dkpZX1g0OUVCblRzMjRUNjBiT09iTTJ0ei1JMWs0aS1kVGtIVy1OVmU3Nk42X0R1SUUyV2JEYnNSV0gxNGNsdWpIbGVaRU80?oc=5",
+     "title": "【びわ湖大津プリンスホテル】地上130mの「びわ湖の特等席」で絶景をひとりじめ 特別な一室でマジックタイムの空の移ろいと目の前で打ちあがる大迫力の花火を満喫",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TQzcwYmprTWt4M3dzMUI5MmFKNTJjMDRmQzQ3TVQ3bUpuMXI5TVFxancwVGZCVXpkZ2o1NFdBNzFIT3dOREJYbE84eEhxcGtzUFM4aTJwTTV1VFJadXF3WmhWeExTQUU4NEc0?oc=5",
      "desc": "",
      "pub": "2026-12-18",
      "img": "",
-     "source": "大津市",
+     "source": "PR TIMES",
      "dates": [],
      "keywords": [
-      "イベント"
+      "花火"
      ]
     },
     {
@@ -1720,7 +1703,7 @@
     }
    ],
    "latest_pub": "2026-12-28",
-   "fetched": 32
+   "fetched": 33
   },
   {
    "id": "hiyoshi",
@@ -1789,25 +1772,6 @@
    ],
    "recent": [
     {
-     "title": "横浜市認定歴史的建造物の古民家が商業施設に！「新綱島MICCA」10月28日開業、計21店舗が出店",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tell0b2VOWjhzZlU3UmpmZTR6LTg1ZWlHemw2bXZLQkdJUUlISFRkMFFPT3FRRUtRZE9tTW1WbWxVelRpamxyZEhzR056THdrdEp4aHN30gFbQVVfeXFMTU14ZjJCcHRrU0ZqU2tLd3dTS1RHRFVBakdlVXkxQ2tZYlNDek0yU3NNSl9NXzdLbmFZQzBqb3JkR05NT2Z3Zy1JVzFESURDOTc2QjFHeDd2ZXh3QQ?oc=5",
-     "desc": "",
-     "pub": "2026-12-26",
-     "img": "",
-     "source": "ウォーカープラス",
-     "dates": [
-      [
-       "2026-10-28",
-       "2026-10-28"
-      ],
-      [
-       "2026-10-28",
-       "2026-10-28"
-      ]
-     ],
-     "keywords": []
-    },
-    {
      "title": "新横浜にキャンディー専門店「パパブブレ」　期間限定で出店",
      "link": "https://kohoku.keizai.biz/headline/4485/",
      "desc": "キャンディー専門店「PAPABUBBLE（パパブブレ）」の期間限定ショップが12月16日、キュービックプラザ新横浜（横浜市港北区新横浜2）3階にオープンした。",
@@ -1822,6 +1786,18 @@
      ],
      "keywords": [
       "オープン"
+     ]
+    },
+    {
+     "title": "【2026年】ゴールデンウィーク（GW）におすすめ！東急線沿線おでかけスポット・イベントまとめ",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaV9YajZoM3duVDRXQTlpRzVCM2gwcGpJcGJ5ZFByQkZvNWhKYURCLXZKY3gxWlc2TUhSekliMHhNd2xRaTF4WkpIUVZackd2ZHFiQlBNWDlla0RuNGlfcFZJSGlGT2N5X3poOVRvZXoxWTJlZVJlNGh1ZEtLLWw3eDk5Zw?oc=5",
+     "desc": "",
+     "pub": "2026-12-24",
+     "img": "",
+     "source": "東急・東急電鉄公式サイト",
+     "dates": [],
+     "keywords": [
+      "イベント"
      ]
     },
     {
@@ -1976,18 +1952,6 @@
      ]
     },
     {
-     "title": "日吉でスポーツイベント　発達特性のある子に向け体験会〈横浜市港北区〉",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rTHlDT1FXV0sxTTNkSnN6WHpXeTFiM3Q3OER3RjIzMFIyWnV3eU0zMk5WZ01EeDJsMG1UVFFDMzFnTlZnZUUyWS1GMDk4Q0hCZ2ZfZGtnSEFncUZXdUs4TzJFSjQwelJ2U0FPdURLRHdGT2NKOTkxOTc3Z9IBgAFBVV95cUxQd3hYS1VkZGYtUl9DX1VIWWh2M2hYQmxvbUlOMkJHWWZyd1FtcTg0VWxIZjhmOFFTWkJkbW5ZYkRxMWJDUWNPN0pNME1xd3VaQjl5eldQY2s3VG5YNWdRYklrUmppWENzRzBDaHdXM0FHMDdMVE95bTV1ZlNETGl1UA?oc=5",
-     "desc": "日吉でスポーツイベント 発達特性のある子に向け体験会〈横浜市港北区〉",
-     "pub": "2026-12-11",
-     "img": "",
-     "source": "ｄメニューニュース",
-     "dates": [],
-     "keywords": [
-      "イベント"
-     ]
-    },
-    {
      "title": "相鉄グループ、園芸博出展施設の詳細発表　新型車両使った体験企画も",
      "link": "https://kohoku.keizai.biz/headline/4478/",
      "desc": "相鉄グループが12月8日、2027年国際園芸博覧会（GREEN×EXPO 2027）のキッズビレッジに出展する施設「SOTETSU PARK（そうてつぱーく）」の詳細を発表した。",
@@ -2030,9 +1994,26 @@
      "keywords": [
       "祭"
      ]
+    },
+    {
+     "title": "センター北にドーナツ専門店「ジャック イン ザ ドーナツ」　市内3店舗目",
+     "link": "https://kohoku.keizai.biz/headline/4476/",
+     "desc": "ドーナツ専門店「JACK IN THE DONUTS（ジャック イン ザ ドーナツ）」（TEL 045-532-8722）が12月10日、ノースポート・モール（横浜市都筑区中川中央1）3階のフードコートにオープンする。",
+     "pub": "2026-12-07",
+     "img": "https://images.keizai.biz/kohoku_keizai/headline/1797328130.jpg",
+     "source": "港北経済新聞",
+     "dates": [
+      [
+       "2026-12-10",
+       "2026-12-10"
+      ]
+     ],
+     "keywords": [
+      "オープン"
+     ]
     }
    ],
-   "latest_pub": "2026-12-26",
+   "latest_pub": "2026-12-25",
    "fetched": 39
   },
   {
@@ -2296,7 +2277,7 @@
     }
    ],
    "latest_pub": "2026-12-28",
-   "fetched": 47
+   "fetched": 48
   },
   {
    "id": "kiyamachi",
@@ -2333,6 +2314,18 @@
      "source": "烏丸経済新聞",
      "img": "https://images.keizai.biz/karasuma_keizai/headline/1798448194268497.jpg",
      "keywords": []
+    },
+    {
+     "start": "2027-02-28",
+     "end": "2027-02-28",
+     "title": "京都マラソン2027は2月21日、前回の前夜は中京区+22%｜大阪2/28と2月ADRの谷で組む2泊設計",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVmdYQ3Q5WFlZRDd3UE40anpOQjFIdlZ3QUloa0hicjhuTnNBSklLVUNGVGpLYkJjNTFSTHBJVGJER05lRnNVUUZEem9TQnRzQ05HSXJWYUhFaWxGa3JzSjlKLWNYSWpDOVhLZmItX1ozYmExaVV6QWdrTDE0NGNzb3JfSDVmR1NpRmF3czYtdDdKbXd4WjVGWHZBUHFhenRJUzY5U1hsWQ?oc=5",
+     "desc": "",
+     "source": "HotelBank",
+     "img": "",
+     "keywords": [
+      "マラソン"
+     ]
     }
    ],
    "recent": [
@@ -2364,16 +2357,6 @@
        "2026-12-18"
       ]
      ],
-     "keywords": []
-    },
-    {
-     "title": "魯山人の宇宙 魂を刳る 美がほしい (京都市下京区)",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtNUNseU1kQTAyRmMwVjM2Y2pFLTFPelBMd1E4Y1RDOENleWtLVFNPbzZoQW8xMzhOOEhSd2U0N0NfRUItVkFpWXp4QnhVdlBUTVFFYWxIanJnUTJMdHlaU1NpRVcyOVZUMFNSRGZn?oc=5",
-     "desc": "",
-     "pub": "2026-12-28",
-     "img": "",
-     "source": "京都新聞デジタル",
-     "dates": [],
      "keywords": []
     },
     {
@@ -2455,6 +2438,24 @@
      ]
     },
     {
+     "title": "【京都初開催】未経験の子どもが10分でステージデビュー！木屋町のクリスマスマーケットで「ONESTEP CHALLENGE STAGE」12/19・20開催",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kUHMxQ2ptUmY2ZmQyZXNxXzFLajZmREY1VC1lSlZuRmtudl8wSjkzb3Byakc2LUJ4MmlDdl96Q3pwUHNiZWhUbUVuRi1HSG1XMUR3Z2txMWNTN3hjSjhDcmlTUFhyRTNnRU1R?oc=5",
+     "desc": "",
+     "pub": "2026-12-11",
+     "img": "",
+     "source": "PR TIMES",
+     "dates": [
+      [
+       "2026-12-19",
+       "2026-12-19"
+      ]
+     ],
+     "keywords": [
+      "開催",
+      "クリスマス"
+     ]
+    },
+    {
      "title": "二条駅前で「タンタンマーケット」　丹波・丹後・京北などの作り手が出店",
      "link": "https://karasuma.keizai.biz/headline/3817/",
      "desc": "京都府内の生産者やものづくりに携わる人が出店する「TanTan Market（タンタンマーケット）」が12月19日、BiVi二条（京都市中京区西ノ京栂尾町）1階の屋内イベントスペースで開かれる。",
@@ -2526,7 +2527,7 @@
     }
    ],
    "latest_pub": "2026-12-28",
-   "fetched": 39
+   "fetched": 43
   },
   {
    "id": "tsukishima",
@@ -2570,6 +2571,18 @@
      "keywords": []
     },
     {
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "title": "【三井ショッピングパーク アーバンドック ららぽーと豊洲】1月1日元日より『福袋＆ バーゲン』開催！",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54N19TaWJRWW92VmRKYXpoNW94cXBNRkh4eG04WVFwNmxkZjVOQ0FwZTZfTlduS3ZNcWpLMkZuOXBGVGNCZENWbUNvRWJmLXlMWDVMcno5TmdZM1luR0tHckJWX0gtUFBnZ29J?oc=5",
+     "desc": "",
+     "source": "PR TIMES",
+     "img": "",
+     "keywords": [
+      "開催"
+     ]
+    },
+    {
      "start": "2027-01-05",
      "end": "2027-01-05",
      "title": "アロフト東京銀座で「いちごの収穫祭」　ブランドイチゴを食べ放題で提供",
@@ -2604,6 +2617,19 @@
    ],
    "recent": [
     {
+     "title": "「東京クリスマスマーケット」新豊洲イベント、一時閉鎖を発表 チケット購入者に“返金”呼びかけ",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KdFNHZlZ0TGxQVVhfbkw4ZEFUOHAzLTBEbFZzWFVZMDA0Um1hVnR1OUNlaTh1aWwtZXVMMW54WmhsQXhaZExxem9VaUJqVGFhNFZVZEdjd1pFU0VvZDBoWkFVdjBJTkhzVjhQOVlETE5GWnRWMU84ag?oc=5",
+     "desc": "",
+     "pub": "2026-12-29",
+     "img": "",
+     "source": "山陽新聞",
+     "dates": [],
+     "keywords": [
+      "イベント",
+      "クリスマス"
+     ]
+    },
+    {
      "title": "銀座のホテルで推し活体験　デザートやカクテルで青の世界を表現",
      "link": "https://ginza.keizai.biz/headline/4548/",
      "desc": "アロフト by マリオット東京銀座（中央区銀座6）1階のバー「W XYZ Bar」が1月1日から、青をテーマにした推し活体験「Dive in Blue」を提供する。",
@@ -2619,17 +2645,14 @@
      "keywords": []
     },
     {
-     "title": "「東京クリスマスマーケット」新豊洲イベント、一時閉鎖を発表 チケット購入者に“返金”呼びかけ",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcG9vMTZYTlU0RHU0eTRMLXR4Sy02aER1a1BnMVU0M2N4SW9DN00zYjNZdFlRTEhZZTlIbTltUGpFN2ZPRnNVRGd4NjNacFhxSDZQMUJUT2ltMjJ3WEFOMUt1STFHUjdUQjducmI0NXlBSUd4NkptSHVDUzlxd0MwMjlmeER4aDZkNUVXZWI5RzN1Y090OGFfUzFwT1NoWWdkYUpzamNFV2w5b2NrNlMyRmp2dVpzY2RHWTZIMjUzVEdpQm1OSDIwWEdlRl9qUklUMGNiNjE5MTVMbDlkbHhTMXlhN1FCLV83dnc1WjhwOVRZUktXMV84UmNn?oc=5",
+     "title": "【2026〜2027 年末年始】豊洲・有明・東雲の商業施設＆スーパー 営業時間・休業情報",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKUElEakluZFkxV3MyUU1fdVpMN2VXRkRVeUoydmRCQjFpVThFTk1MaVRScVFJY0hXNXV3dldnamt5M2VpX2F3S1hXRzJaZ1hlS0tZaEN4Q2pYNnpfaEkzYnlsTXEzaENveVlla1prRFBCZnM?oc=5",
      "desc": "",
      "pub": "2026-12-27",
      "img": "",
-     "source": "山陽新聞",
+     "source": "とよすと",
      "dates": [],
-     "keywords": [
-      "イベント",
-      "クリスマス"
-     ]
+     "keywords": []
     },
     {
      "title": "資生堂パーラー銀座本店、旬の食材を使ったコース料理を限定提供",
@@ -2662,30 +2685,6 @@
      "keywords": []
     },
     {
-     "title": "【豊洲・有明・お台場など】2026年11月・12月のイベントスケジュール",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwSjB0RkY2UDZjU2F5NVA3SUlIZ1Brb0xjbHhFamZfT2duQnRaTjJEZE1vbzJiY09uOWNCaXZfSkk5WURidlZqYmJoaWkzbmgxWVBqN1pPTjl6ajdmR2dvdjdR?oc=5",
-     "desc": "",
-     "pub": "2026-12-26",
-     "img": "",
-     "source": "とよすと",
-     "dates": [],
-     "keywords": [
-      "イベント"
-     ]
-    },
-    {
-     "title": "新豊洲のサイタブリア、年内最終日に「もちつき大会」！おしるこなどで温まろう！",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HTnVCNmltMGVmdWw2NFJBWmNWYm5qLW5uenVXRndzRzIyeXFQbjNmOFVLcF9FZzRQTXpyRjFWdFNZeW9GNEZnZmtUblZNVU1HVDlEOTdTUl9ZUWhZUHdrV3AtYXlOaVB4U1VIdjkxSUs0VVU?oc=5",
-     "desc": "",
-     "pub": "2026-12-26",
-     "img": "",
-     "source": "とよすと",
-     "dates": [],
-     "keywords": [
-      "大会"
-     ]
-    },
-    {
      "title": "東京クリスマスマーケット2026 in 新豊洲｜レッツエンジョイ東京",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43YmlGVThBVkMtOWRzNF9udlBWd3M3SGlZLTV2UGN0dkRNaTBwR3ljTU9wU1JSTlpBUF9jbkd3N25CLTZWTngxc3V1bEN2U2NJR1E?oc=5",
      "desc": "",
@@ -2698,25 +2697,24 @@
      ]
     },
     {
-     "title": "【12月26日（土）・27日（日）】東京クリスマスマーケットが新豊洲でアンコール開催！",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KQjJPT3Q2MXN3Sk5WYTBHaDI4S05nX21PeTJldENlZTdPYmY0T0xMV2lvX1dlajZXTUIxR2tDdHZFR2EydzlRSGI3cC0wSHRPRl9IbnYtdXJsazBtcWRKTzRBSy1wSWxBTDdv?oc=5",
+     "title": "【三井ショッピングパーク アーバンドック ららぽーと豊洲】1月1日元日より『福袋＆ バーゲン』開催！",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54N19TaWJRWW92VmRKYXpoNW94cXBNRkh4eG04WVFwNmxkZjVOQ0FwZTZfTlduS3ZNcWpLMkZuOXBGVGNCZENWbUNvRWJmLXlMWDVMcno5TmdZM1luR0tHckJWX0gtUFBnZ29J?oc=5",
      "desc": "",
      "pub": "2026-12-24",
      "img": "",
      "source": "PR TIMES",
      "dates": [
       [
-       "2026-12-26",
-       "2026-12-26"
+       "2027-01-01",
+       "2027-01-01"
       ],
       [
-       "2026-12-26",
-       "2026-12-26"
+       "2027-01-01",
+       "2027-01-01"
       ]
      ],
      "keywords": [
-      "開催",
-      "クリスマス"
+      "開催"
      ]
     },
     {
@@ -2794,6 +2792,18 @@
      ]
     },
     {
+     "title": "エンデンジャー、新豊洲「東京クリスマスマーケット」でクリスマス限定のDJミックスを披露",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE95ZERRWlpNNXp6TGNzV19CUVRYYWtSbGFLMDNrWGJuYmlTYTEteWtaVS1kbVI2WUl2c2JTbHRqeXlIZGl0di1XelBHZEU?oc=5",
+     "desc": "",
+     "pub": "2026-12-19",
+     "img": "",
+     "source": "ナタリー",
+     "dates": [],
+     "keywords": [
+      "クリスマス"
+     ]
+    },
+    {
      "title": "【会期再延長】「ティム・バートンのラビリンス」が東京・豊洲で4月15日まで ティム・バートンの創造世界を体感できる没入型展覧会",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xUThOUUxhWXBUYV9tRjNrMzFZdlRNdFRISDVOMFpaLVY0VHhTZnp2ZkNKblZMQXVYbVZTdkt3ODg1Qy1uVG44UENOYnhWZy1sb3JKYWpUcTZZRTh0VHkybFY1ZzhtVUhf?oc=5",
      "desc": "",
@@ -2828,8 +2838,8 @@
      "keywords": []
     }
    ],
-   "latest_pub": "2026-12-28",
-   "fetched": 69
+   "latest_pub": "2026-12-29",
+   "fetched": 72
   },
   {
    "id": "kariya",
@@ -2860,6 +2870,19 @@
     {
      "start": "2026-12-26",
      "end": "2026-12-31",
+     "title": "【愛知】2026年12月26日～31日｜年末・大晦日開催の無料イベント9選 科学体験＆イルミ",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TcGpObnk2amR2WHc5OEFmT0s1dHhWY1IxZFFCVUlXMS1qMU1BRHhzb3VPU3EwNm9TeEI3czBqTWUtYkVVZV9reGRWNmw0NWxoQ0E?oc=5",
+     "desc": "",
+     "source": "いこーよニュース",
+     "img": "",
+     "keywords": [
+      "イベント",
+      "開催"
+     ]
+    },
+    {
+     "start": "2026-12-26",
+     "end": "2026-12-31",
      "title": "【東海】2026年12月26日～31日｜年末・大晦日開催の無料イベント13選 科学祭＆餅つき",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yejVEQmdYRE9Sd2VCWGZvNjdRRVRfS0JCNHE1NXlHbXZTT0JiVHMzbTJuandaMDZWZHQ1TlI1OUVrd2hFbE1tZFA2RWhiQnRnUGc?oc=5",
      "desc": "",
@@ -2885,6 +2908,43 @@
     }
    ],
    "recent": [
+    {
+     "title": "豊田スタジアムで「とよた元気まつり」　はたらくクルマや愛犬マルシェも",
+     "link": "https://toyota.keizai.biz/headline/1524/",
+     "desc": "「とよた元気まつり」が12月26日、豊田スタジアム（豊田市千石町7）と隣接する千石公園で開催された。",
+     "pub": "2026-12-28",
+     "img": "https://images.keizai.biz/toyota_keizai/headline/1798459449307261.jpg",
+     "source": "豊田経済新聞",
+     "dates": [
+      [
+       "2026-12-26",
+       "2026-12-26"
+      ]
+     ],
+     "keywords": [
+      "まつり",
+      "開催",
+      "マルシェ"
+     ]
+    },
+    {
+     "title": "豊田で「大軽トラマルシェ」　地産野菜直売、アンバサダーのスギちゃんも登場",
+     "link": "https://toyota.keizai.biz/headline/1525/",
+     "desc": "豊田スタジアム（豊田市千石町7）で12月26日、「大軽トラマルシェ」が開催された。",
+     "pub": "2026-12-28",
+     "img": "https://images.keizai.biz/toyota_keizai/headline/1798459790243761.jpg",
+     "source": "豊田経済新聞",
+     "dates": [
+      [
+       "2026-12-26",
+       "2026-12-26"
+      ]
+     ],
+     "keywords": [
+      "開催",
+      "マルシェ"
+     ]
+    },
     {
      "title": "メグリアキャラクター「ピィちゃん」、クリスマスケーキを家庭にお届け",
      "link": "https://toyota.keizai.biz/headline/1522/",
@@ -2958,6 +3018,28 @@
      "source": "豊田経済新聞",
      "dates": [],
      "keywords": []
+    },
+    {
+     "title": "【愛知】2026年12月26日～31日｜年末・大晦日開催の無料イベント9選 科学体験＆イルミ",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TcGpObnk2amR2WHc5OEFmT0s1dHhWY1IxZFFCVUlXMS1qMU1BRHhzb3VPU3EwNm9TeEI3czBqTWUtYkVVZV9reGRWNmw0NWxoQ0E?oc=5",
+     "desc": "",
+     "pub": "2026-12-24",
+     "img": "",
+     "source": "いこーよニュース",
+     "dates": [
+      [
+       "2026-12-26",
+       "2026-12-31"
+      ],
+      [
+       "2026-12-26",
+       "2026-12-31"
+      ]
+     ],
+     "keywords": [
+      "イベント",
+      "開催"
+     ]
     },
     {
      "title": "保見中生徒　アーティストと共にダストボックスをペイント",
@@ -3045,28 +3127,13 @@
      "title": "生成AIイラストでイケオジになった「鬼日向」水野勝成のモデルは… 愛知県刈谷市で謎解きイベントに登場",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50VzRCQkRlX0thcFZwWDYyZmd3THk2cUFab2dMbDVEd2dxRjVEQzVEb3BNSGlpLW1CS29hQkd3U1BWVTdwRHY1Rk5Zakc1dTNIcGRPSw?oc=5",
      "desc": "",
-     "pub": "2026-12-20",
+     "pub": "2026-12-21",
      "img": "",
      "source": "中日新聞Web",
      "dates": [],
      "keywords": [
       "イベント"
      ]
-    },
-    {
-     "title": "みよし・すみれ保育園で餅つき　園児らが日本の伝統文化を体験",
-     "link": "https://toyota.keizai.biz/headline/1513/",
-     "desc": "みよし市立すみれ保育園（みよし市三好町）で12月18日、年末恒例の餅つきが行われた。",
-     "pub": "2026-12-19",
-     "img": "https://images.keizai.biz/toyota_keizai/headline/1797676016.jpg",
-     "source": "豊田経済新聞",
-     "dates": [
-      [
-       "2026-12-18",
-       "2026-12-18"
-      ]
-     ],
-     "keywords": []
     },
     {
      "title": "【ママHOLIDAYフェスタ】2025年の開催予定",
@@ -3080,42 +3147,10 @@
       "フェス",
       "開催"
      ]
-    },
-    {
-     "title": "グリーンステーション三好で切り干し大根の目ぞろえ会　4トンの出荷見込む",
-     "link": "https://toyota.keizai.biz/headline/1512/",
-     "desc": "「切り干し大根の目ぞろえ会」が12月17日、グリーンステーション三好（みよし市三好町）で開かれた。",
-     "pub": "2026-12-18",
-     "img": "https://images.keizai.biz/toyota_keizai/headline/1797588494.jpg",
-     "source": "豊田経済新聞",
-     "dates": [
-      [
-       "2026-12-17",
-       "2026-12-17"
-      ]
-     ],
-     "keywords": []
-    },
-    {
-     "title": "1/17(日) みんなあつまれ♪ うたのママパパ ファミリーコンサート🎼",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oMHNoc0U2RFYzdXJfNEthdTc0Q3lzYm1HOWlZNXgxaGFmenZkSXAxcTYwbkxvTlpCSUVPWk51S1JQbG50V202OU9ZYjZSbk1YV1NYVjdreFJkVnFsSUQ5a2pOdjVNUXB0TkE?oc=5",
-     "desc": "",
-     "pub": "2026-12-14",
-     "img": "",
-     "source": "家サイト",
-     "dates": [
-      [
-       "2027-01-17",
-       "2027-01-17"
-      ]
-     ],
-     "keywords": [
-      "コンサート"
-     ]
     }
    ],
-   "latest_pub": "2026-12-25",
-   "fetched": 21
+   "latest_pub": "2026-12-28",
+   "fetched": 22
   },
   {
    "id": "sapporo",
@@ -3488,7 +3523,7 @@
     }
    ],
    "latest_pub": "2026-12-29",
-   "fetched": 42
+   "fetched": 44
   },
   {
    "id": "teradacho",
@@ -3525,16 +3560,6 @@
    ],
    "upcoming": [
     {
-     "start": "2027-01-02",
-     "end": "2027-01-02",
-     "title": "【あべのハルカス近鉄本店】2027年初売り、1月2日(土)からスタート | 株式会社近鉄百貨店のプレスリリース",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jSjNZZ0tGQ2R1aENnamNZdG9yTE5nYi1MbXNHVmp6Q0gzMURRblV2UFM5eTloQVBKQi10dGM1SWdmenJaZDQzZm1HR0dfel9KZVJMRDlKUTdBRW54bFFtVUZFUHpQa1VXRDVF?oc=5",
-     "desc": "",
-     "source": "PR TIMES",
-     "img": "",
-     "keywords": []
-    },
-    {
      "start": "2027-01-08",
      "end": "2027-01-08",
      "title": "シルバニアファミリー ウィンターマーケット in あべのハルカス 1月8日より開催!",
@@ -3549,30 +3574,10 @@
    ],
    "recent": [
     {
-     "title": "枚高の生物飼育部が天王寺動物園で企画展",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WZmk1RGs4d3c4T3NNM2U4QWJOVUZwcHh5ck5GbWg3a213YmJidFJWMjI2TTQtOGZKQmtveld4bG5jUjNQZEJtU1h6ZVZOY2toUWxnVjRwaDI0NnM?oc=5",
-     "desc": "",
-     "pub": "2026-12-28",
-     "img": "",
-     "source": "枚方つーしん",
-     "dates": [],
-     "keywords": []
-    },
-    {
-     "title": "【天王寺観光】大阪・天王寺を遊び尽くす！100年以上の歴史ある動物園と日本屈指の超高層ビル、新旧のランドマークを巡る最強モデルコース",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43QUNsS1BRZFJCLVVTbG5kaWlJZXNCb2JJU0ZxblNpdHJGWEpXQ1RhRnJ2amZWWl9NbXN2c21RamVCc25JazBlMEJDWXhzb3ZzdG1nM1h30gFbQVVfeXFMTVFMNmYyRFBNcFVYSnZkblBwS2RQTF96ay1pSV9NdUZCS1JlMWpRakVXOHdtT3JwMWdDWkk2TWZtc1NlTUw2SkZEelVwcmUtbGR2cENjdVFGQzNVZw?oc=5",
-     "desc": "",
-     "pub": "2026-12-26",
-     "img": "",
-     "source": "ウォーカープラス",
-     "dates": [],
-     "keywords": []
-    },
-    {
      "title": "シルバニアファミリー ウィンターマーケット in あべのハルカス 1月8日より開催!",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmZmajlTY2pWb0FpdGRuODdMaUk3U1o0N2JXMm9YOExVUEtjRnVOTm1qVHliVkJieHFuQkxWVWc5cEUxYXpjbWk0aU1RMzJFU1RDN0lQMExDY3doN25vYWxMbTZaUEZyRUVCTFB6a1BPVU10RzZnQTY5TURTaUJwYU42Q3VYRDJsQVdzbUZKc0FRNlR5X0E?oc=5",
      "desc": "",
-     "pub": "2026-12-26",
+     "pub": "2026-12-28",
      "img": "",
      "source": "コラボカフェ",
      "dates": [
@@ -3588,6 +3593,16 @@
      "keywords": [
       "開催"
      ]
+    },
+    {
+     "title": "【天王寺観光】大阪・天王寺を遊び尽くす！100年以上の歴史ある動物園と日本屈指の超高層ビル、新旧のランドマークを巡る最強モデルコース",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43QUNsS1BRZFJCLVVTbG5kaWlJZXNCb2JJU0ZxblNpdHJGWEpXQ1RhRnJ2amZWWl9NbXN2c21RamVCc25JazBlMEJDWXhzb3ZzdG1nM1h30gFbQVVfeXFMTVFMNmYyRFBNcFVYSnZkblBwS2RQTF96ay1pSV9NdUZCS1JlMWpRakVXOHdtT3JwMWdDWkk2TWZtc1NlTUw2SkZEelVwcmUtbGR2cENjdVFGQzNVZw?oc=5",
+     "desc": "",
+     "pub": "2026-12-26",
+     "img": "",
+     "source": "ウォーカープラス",
+     "dates": [],
+     "keywords": []
     },
     {
      "title": "通天閣で年末恒例「干支の引き継ぎ式」　ウマとヒツジが対面",
@@ -3630,19 +3645,6 @@
      ]
     },
     {
-     "title": "四天王寺大学短期大学部が盲導犬を学ぶ地域イベントを藤井寺市で開催",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDc0drWUFSczRsbmY5eUYxaTFjclJYZ3ZZdk91Yl9YakJVQXNTRV9kYTVpX29IOVBOVU01ME0zY25PNkYxUXRiZXlJcGo1bTJRWlZsd3JRYU1EX0JTcGh6Zk83alcxQWZ3OTEtdlNn?oc=5",
-     "desc": "",
-     "pub": "2026-12-23",
-     "img": "",
-     "source": "au Webポータル",
-     "dates": [],
-     "keywords": [
-      "イベント",
-      "開催"
-     ]
-    },
-    {
      "title": "四天王寺大学短期大学部の学生が盲導犬学習ゲームを改良し、 地域イベント「ワン！と広がる知らない世界」を藤井寺市で開催",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82TnhRU2Z1WmpzU0RXZktxV3Q1TjloVllqTncteVYzeUo0bXRRQ3d5MnpLNjdNNGJRSGZySVRyLUgyVEhWcW9SejFyTEdOQQ?oc=5",
      "desc": "",
@@ -3654,25 +3656,6 @@
       "イベント",
       "開催"
      ]
-    },
-    {
-     "title": "【あべのハルカス近鉄本店】2027年初売り、1月2日(土)からスタート | 株式会社近鉄百貨店のプレスリリース",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jSjNZZ0tGQ2R1aENnamNZdG9yTE5nYi1MbXNHVmp6Q0gzMURRblV2UFM5eTloQVBKQi10dGM1SWdmenJaZDQzZm1HR0dfel9KZVJMRDlKUTdBRW54bFFtVUZFUHpQa1VXRDVF?oc=5",
-     "desc": "",
-     "pub": "2026-12-22",
-     "img": "",
-     "source": "PR TIMES",
-     "dates": [
-      [
-       "2027-01-02",
-       "2027-01-02"
-      ],
-      [
-       "2027-01-02",
-       "2027-01-02"
-      ]
-     ],
-     "keywords": []
     },
     {
      "title": "【イベントレポート】Aぇ! group 佐野晶哉 出演！映画『トリツカレ男』FM大阪公開収録 in あべのキューズモール開催！「こんなにキャラクターを好きになりながら演じたのは初めて」",
@@ -3730,6 +3713,16 @@
      ]
     },
     {
+     "title": "出張牡蠣小屋 かき太鼓 あべのキューズモール店(大阪府)の情報",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DYXNTMU5nOW9RMmY2QkNseTZqdk5lTHF3UVhvTUFLNDd5WTFxT3VhQmNDUlF1Rnp0TEc0YWoyUWZtdnRrdXU3QUdyQjh3OEZ0S05ZZ2VBaUN4alU?oc=5",
+     "desc": "",
+     "pub": "2026-12-15",
+     "img": "",
+     "source": "ウォーカープラス",
+     "dates": [],
+     "keywords": []
+    },
+    {
      "title": "アンダーアーマーブランドハウスあべのに藤原恭大選手　来季への抱負語る",
      "link": "https://abeno.keizai.biz/headline/4545/",
      "desc": "大阪出身の千葉ロッテマリーンズ・藤原恭大選手を迎えたイベントが12月13日、アンダーアーマーブランドハウスあべの（大阪市阿倍野区、あべのキューズモール2階）で開催された。",
@@ -3749,12 +3742,37 @@
     },
     {
      "title": "アンダーアーマーブランドハウスあべのに藤原恭大選手 来季への抱負語る",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nUjdLY2dDRi01R0Z0ZUtyOVpqQ3lINDlEVzZGSkljMHpSa2doX0h6Q1U1cTR0OG9Ja2lmRjE4N2tQWGVYMGpLYlZZeDhxcncyT2VpS1laR2pycV9VWHJCQl9oakhUa0JVa2FXcTJ3?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GdndvZzJnUHRIRWR2aXhXNy1VT2tNS0RFNDg0ZDRMeVFKSlJFSjZ5T1l4TUx4RlJ0NTZVZnIxNmpsaHF2ay1oS1BnaE9SZ3l4?oc=5",
      "desc": "",
      "pub": "2026-12-14",
      "img": "",
-     "source": "au Webポータル",
+     "source": "あべの経済新聞",
      "dates": [],
+     "keywords": []
+    },
+    {
+     "title": "あべの経済新聞の2026年PVランキング　商業施設のリニューアル上位",
+     "link": "https://abeno.keizai.biz/headline/4544/",
+     "desc": "あべの経済新聞の2026年年間PV（ページビュー）ランキング1位に輝いたのは、天王寺ミオ（大阪市天王寺区）のリニューアルを伝える記事だった。",
+     "pub": "2026-12-11",
+     "img": "https://images.keizai.biz/abeno_keizai/headline/1797000128.jpg",
+     "source": "あべの経済新聞",
+     "dates": [],
+     "keywords": []
+    },
+    {
+     "title": "天王寺動物園にミャクミャクモニュメント「いらっしゃい」　レガシー展示も",
+     "link": "https://abeno.keizai.biz/headline/4543/",
+     "desc": "ミャクミャクモニュメント「いらっしゃい」が12月8日、天王寺動物園（大阪市天王寺区）に期間限定で設置された。",
+     "pub": "2026-12-09",
+     "img": "https://images.keizai.biz/abeno_keizai/headline/1796804341.jpg",
+     "source": "あべの経済新聞",
+     "dates": [
+      [
+       "2026-12-08",
+       "2026-12-08"
+      ]
+     ],
      "keywords": []
     }
    ],
